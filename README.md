@@ -20,7 +20,7 @@
 <h3 align="left">Connect with me:</h3>
 <p align="left">
 <a href="https://twitter.com/sangxxth" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/twitter.svg" alt="sangxxth" height="30" width="40" /></a>
-<a href="https://linkedin.com/in/sangeeth promod" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="sangeeth promod" height="30" width="40" /></a>
+<a href="https://www.linkedin.com/in/sangeeth-promod-68b5371a9/" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="sangeeth promod" height="30" width="40" /></a>
 <a href="https://fb.com/sangeeth promod kainikkara" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/facebook.svg" alt="sangeeth promod kainikkara" height="30" width="40" /></a>
 <a href="https://instagram.com/sang.xx.th" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="sang.xx.th" height="30" width="40" /></a>
 </p>
