@@ -7,7 +7,7 @@
 
 <p align="left"> <a href="https://twitter.com/sangxxth" target="blank"><img src="https://img.shields.io/twitter/follow/sangxxth?logo=twitter&style=for-the-badge" alt="sangxxth" /></a> </p>
 
-- 🔭 I’m currently working on [The Bagel Project](https://github.com/TheBagelProject)
+- 🔭 I’m currently working on [Schema Lens](https://github.com/SchemaLens)
 
 - 📝 I regularly write articles on [https://medium.com/@sangeethpromod10](https://medium.com/@sangeethpromod10)
 
